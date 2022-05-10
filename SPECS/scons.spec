@@ -17,8 +17,8 @@
 %endif
 
 Name:		    scons
-Version:	    3.0.1
-Release:	    8%{?posttag}%{?dist}
+Version:	    3.1.2
+Release:	    1%{?posttag}%{?dist}
 Summary:	    An Open Source software construction tool
 
 License:	    MIT
@@ -207,6 +207,10 @@ popd
 %endif
 
 %changelog
+* Mon Jan 10 2022 Honza Horak <hhorak@redhat.com> - 3.1.2-1
+- Rebase to 3.1.2
+  Resolves: #1823510
+
 * Fri Jul 20 2018 Honza Horak <hhorak@redhat.com> - 3.0.1-8
 - Do not build python2-scons on rhel>7
   Resolves: #1591722
